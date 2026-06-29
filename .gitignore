@@ -1,0 +1,25 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 模型权重
+*.pth
+*.pt
+*.ckpt
+
+# 训练输出
+logs/
+runs/
+outputs/
+results/
+checkpoints/
+
+# 数据集
+data/
+dataset/
+datasets/
+
+# 编辑器配置
+.vscode/
+.idea/
